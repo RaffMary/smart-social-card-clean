@@ -1,0 +1,44 @@
+{
+  "profile": {
+    "name": "Leela",
+    "subtitle": "A little bit of everything.",
+    "description": "Scegli dove vuoi trovarmi."
+  },
+  "socials": [
+    {
+      "name": "Instagram",
+      "icon": "📸",
+      "url": "https://instagram.com/INSERISCI_USERNAME",
+      "description": "Foto e quotidianità",
+      "enabled": true
+    },
+    {
+      "name": "TikTok",
+      "icon": "🎵",
+      "url": "https://tiktok.com/@INSERISCI_USERNAME",
+      "description": "Video e contenuti",
+      "enabled": true
+    },
+    {
+      "name": "Telegram",
+      "icon": "✈️",
+      "url": "https://t.me/INSERISCI_USERNAME",
+      "description": "Scrivimi direttamente",
+      "enabled": true
+    },
+    {
+      "name": "WhatsApp",
+      "icon": "💬",
+      "url": "https://wa.me/INSERISCI_NUMERO",
+      "description": "Contatto diretto",
+      "enabled": true
+    },
+    {
+      "name": "LinkedIn",
+      "icon": "💼",
+      "url": "https://linkedin.com/in/INSERISCI_USERNAME",
+      "description": "Il mio profilo professionale",
+      "enabled": false
+    }
+  ]
+}

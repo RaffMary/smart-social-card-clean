@@ -1,0 +1,83 @@
+// SMART SOCIAL CARD
+// Caricamento della configurazione
+document.addEventListener("DOMContentLoaded", () => {
+loadSocialCard();
+
+document.getElementById("save-contact").addEventListener("click", saveContact);
+});
+
+async function loadSocialCard() {
+try {
+const response = await fetch("config/socials.json");
+
+    if (!response.ok) {
+        throw new Error("Impossibile caricare la configurazione");
+    }
+
+    const data = await response.json();
+
+    // Aggiorna le informazioni del profilo
+    document.querySelector(".profile-name").textContent = data.profile.name;
+    document.querySelector(".profile-subtitle").textContent = data.profile.subtitle;
+    document.querySelector(".profile-description").textContent = data.profile.description;
+
+    // Crea i pulsanti dei social
+    const socialContainer = document.getElementById("social-links");
+    socialContainer.innerHTML = "";
+
+    data.socials
+        .filter(social => social.enabled)
+        .forEach(social => {
+            const link = document.createElement("a");
+
+            link.className = "social-card";
+            link.href = social.url;
+            link.target = "_blank";
+            link.rel = "noopener noreferrer";
+
+            link.innerHTML = `
+                <span class="social-icon">${social.icon}</span>
+                <span class="social-info">
+                    <strong>${social.name}</strong>
+                    <small>${social.description}</small>
+                </span>
+                <span class="social-arrow">→</span>
+            `;
+
+            socialContainer.appendChild(link);
+        });
+
+} catch (error) {
+    console.error("Errore Smart Social Card:", error);
+
+    document.getElementById("social-links").textContent =
+        "Non è stato possibile caricare i social. Riprova più tardi.";
+}
+}
+// GENERAZIONE CONTATTO DIGITALE
+function saveContact() {
+const contact = "BEGIN:VCARD\n" +
+    "VERSION:3.0\n" +
+    "N:COGNOME;NOME;;;\n" +
+    "FN:NOME COGNOME\n" +
+    "TEL;TYPE=CELL:NUMERO\n" +
+    "EMAIL:EMAIL\n" +
+    "URL:https://raffmary.github.io/smart-social-card/\n" +
+    "END:VCARD";
+
+const blob = new Blob([contact], {
+    type: "text/vcard;charset=utf-8"
+});
+
+const url = URL.createObjectURL(blob);
+const link = document.createElement("a");
+
+link.href = url;
+link.download = "Contatto.vcf";
+
+document.body.appendChild(link);
+link.click();
+
+document.body.removeChild(link);
+URL.revokeObjectURL(url);
+}
