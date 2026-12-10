@@ -103,16 +103,23 @@ box-shadow: 0 8px 22px rgba(130, 100, 160, 0.2);
     50% { opacity: 1; transform: scale(1.04); }
 }
 .profile-name {
-font-size: 29px;
-margin-bottom: 6px;
+    font-size: 29px;
+    margin-bottom: 6px;
+    color: #ffffff;
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.65);
 }
 .profile-subtitle {
-font-size: 14px;
-opacity: 0.8;
-margin-bottom: 12px;
+    font-size: 14px;
+    opacity: 1;
+    color: #fff4e8;
+    text-shadow: 0 1px 5px rgba(0, 0, 0, 0.75);
+    margin-bottom: 12px;
 }
 .profile-description {
-font-size: 15px;
+    font-size: 15px;
+    color: #fff4e8;
+    line-height: 1.6;
+    text-shadow: 0 1px 5px rgba(0, 0, 0, 0.8);
 }
 /* SOCIAL */
 .social-section h2 {
