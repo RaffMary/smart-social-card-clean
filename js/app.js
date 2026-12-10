@@ -4,6 +4,7 @@ document.addEventListener("DOMContentLoaded", () => {
 loadSocialCard();
 
 document.getElementById("save-contact").addEventListener("click", saveContact);
+    generateQRCode();
 });
 
 async function loadSocialCard() {
@@ -80,4 +81,23 @@ link.click();
 
 document.body.removeChild(link);
 URL.revokeObjectURL(url);
+}
+// GENERAZIONE QR CODE
+function generateQRCode() {
+const qrContainer = document.getElementById("qrcode");
+
+if (!qrContainer) {
+    return;
+}
+
+qrContainer.innerHTML = "";
+
+new QRCode(qrContainer, {
+    text: "https://raffmary.github.io/smart-social-card-clean/",
+    width: 180,
+    height: 180,
+    colorDark: "#51475b",
+    colorLight: "#ffffff",
+    correctLevel: QRCode.CorrectLevel.H
+});
 }
