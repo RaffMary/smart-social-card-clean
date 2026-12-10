@@ -174,7 +174,8 @@ font-size: 15px;
 }
 .social-info small {
 font-size: 12px;
-opacity: 0.7;
+opacity: 1;
+color: #554a60;
 }
 .social-arrow {
 font-size: 20px;
@@ -195,7 +196,7 @@ background: linear-gradient(
     var(--lavender)
 );
 
-color: var(--text);
+color: #40364a;
 font-size: 15px;
 font-weight: 600;
 
