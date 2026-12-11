@@ -335,15 +335,20 @@ body {
 }
 
 @media (max-width: 600px) {
+
 body {
-padding: 12px;
+    min-height: 100vh;
+    min-height: 100svh;
+    padding: 10px;
+    align-items: stretch;
+    box-sizing: border-box;
 }
 
 #app {
     width: 100%;
-    max-width: 100%;
-    min-height: calc(100vh - 24px);
-    min-height: calc(100svh - 24px);
+    max-width: none;
+    min-height: calc(100vh - 20px);
+    min-height: calc(100svh - 20px);
     margin: 0;
     padding: 40px 24px;
     border-radius: 28px;
