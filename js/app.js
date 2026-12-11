@@ -67,7 +67,7 @@ const contact = "BEGIN:VCARD\n" +
     "FN:Raffaela Maria Del Giacinto\n" +
     "TEL;TYPE=CELL:+393279839495\n" +
     "EMAIL:raffmary@live.com\n" +
-    "URL:https://raffmary.github.io/smart-social-card/\n" +
+    "URL:https://raffmary.github.io/smart-social-card-clean/\n" +
     "END:VCARD";
 
 const blob = new Blob([contact], {
