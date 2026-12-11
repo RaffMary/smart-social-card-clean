@@ -13,13 +13,6 @@
       "enabled": true
     },
     {
-      "name": "TikTok",
-      "icon": "🎵",
-      "url": "https://tiktok.com/@INSERISCI_USERNAME",
-      "description": "Video e contenuti",
-      "enabled": true
-    },
-    {
       "name": "Telegram",
       "icon": "✈️",
       "url": "https://t.me/INSERISCI_USERNAME",
@@ -38,7 +31,14 @@
       "icon": "💼",
       "url": "https://linkedin.com/in/INSERISCI_USERNAME",
       "description": "Il mio profilo professionale",
-      "enabled": false
+      "enabled": true
+    },
+    {
+      "name": "Email",
+      "icon": "✉️",
+      "url": "mailto:INSERISCI_EMAIL",
+      "description": "Scrivimi via email",
+      "enabled": true
     }
   ]
 }
