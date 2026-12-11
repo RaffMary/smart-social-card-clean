@@ -8,21 +8,21 @@
     {
       "name": "Instagram",
       "icon": "📸",
-      "url": "https://instagram.com/INSERISCI_USERNAME",
+      "url": "https://instagram.com/@_dg.rm_",
       "description": "Foto e quotidianità",
       "enabled": true
     },
     {
       "name": "Telegram",
       "icon": "✈️",
-      "url": "https://t.me/INSERISCI_USERNAME",
+      "url": "https://t.me/@Ramadelgia",
       "description": "Scrivimi direttamente",
       "enabled": true
     },
     {
       "name": "WhatsApp",
       "icon": "💬",
-      "url": "https://wa.me/INSERISCI_NUMERO",
+      "url": "https://wa.me/+393279839495",
       "description": "Contatto diretto",
       "enabled": true
     },
@@ -36,7 +36,7 @@
     {
       "name": "Email",
       "icon": "✉️",
-      "url": "mailto:INSERISCI_EMAIL",
+      "url": "mailto:raffmary@live.com",
       "description": "Scrivimi via email",
       "enabled": true
     }
