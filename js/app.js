@@ -34,8 +34,11 @@ const response = await fetch("config/socials.json");
 
             link.className = "social-card";
             link.href = social.url;
-            link.target = "_blank";
-            link.rel = "noopener noreferrer";
+
+if (!social.url.startsWith("mailto:")) {
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+}
 
             link.innerHTML = `
                 <span class="social-icon">${social.icon}</span>
