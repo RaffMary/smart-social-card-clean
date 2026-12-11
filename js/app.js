@@ -63,10 +63,10 @@ if (!social.url.startsWith("mailto:")) {
 function saveContact() {
 const contact = "BEGIN:VCARD\n" +
     "VERSION:3.0\n" +
-    "N:COGNOME;NOME;;;\n" +
-    "FN:NOME COGNOME\n" +
-    "TEL;TYPE=CELL:NUMERO\n" +
-    "EMAIL:EMAIL\n" +
+    "N:Del Giacinto;Raffaela Maria;;;\n" +
+    "FN:Raffaela Maria Del Giacinto\n" +
+    "TEL;TYPE=CELL:+393279839495\n" +
+    "EMAIL:raffmary@live.com\n" +
     "URL:https://raffmary.github.io/smart-social-card/\n" +
     "END:VCARD";
 
